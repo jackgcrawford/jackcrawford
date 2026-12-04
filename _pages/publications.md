@@ -65,7 +65,6 @@ author_profile: true
 <table class="tg">
 <tbody>
 <tr>
-  <tr>
 <td width="5%">[1]</td>
 <td width="85%"><strong>United Nations ESCAP</strong>.<br><em>The Emergency Power Supply Parked on Our Streets.</em></td>
 <td width="10%"><a href="https://www.unescap.org/blog/emergency-power-supply-parked-our-streets" target="_blank"><strong>Available here</strong></a></td>
