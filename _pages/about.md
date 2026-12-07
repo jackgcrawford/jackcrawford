@@ -1,7 +1,7 @@
 ---
-title: "Climate Finance and Transport Economist in Asia-Pacific"
+title: "Climate Finance and Economist in Asia-Pacific"
 page_title: "Jack Gregory Crawford | Climate Finance and Transport Economist in Asia-Pacific"
-description: "Jack Gregory Crawford is Climate Finance and Transport Economist in Asia and the Pacific."
+description: "Jack Gregory Crawford is Climate Finance and Economist in Asia and the Pacific."
 image: /images/JackCrawford_Headshot-2.jpeg
 author_profile: true
 redirect_from: 
