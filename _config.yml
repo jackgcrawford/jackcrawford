@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Jack Gregory Crawford, PMP®"
 title_separator          : "-"
 name                     : &name "Jack Gregory Crawford, PMP®"
-description              : &description "Climate Finance and Transport Economist"
+description              : &description "Transport Economics and Sustainable Mobility"
 url                      : https://jackcrawford.net # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -23,7 +23,7 @@ author:
   avatar           : "JackCrawford_Headshot-2.jpeg"
   name             : "Jack Crawford, PMP®"
   pronouns         : # example: "she/her"  
-  bio              : "Climate Finance and Transport Economist"
+  bio              : "Transport Economics and Sustainable Mobility"
   location         : 
   employer         : 
   email            : "jack.crawford.84h@st.kyoto-u.ac.jp" 
