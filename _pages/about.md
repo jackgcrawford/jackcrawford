@@ -1,7 +1,7 @@
 ---
 title: "Climate Finance and Economist in Asia-Pacific"
-page_title: "Jack Gregory Crawford | Climate Finance and Transport Economist in Asia-Pacific"
-description: "Jack Gregory Crawford is Climate Finance and Economist in Asia and the Pacific."
+page_title: "Jack Gregory Crawford - Transport Economics and Sustainable Mobility"
+description: "Jack Gregory Crawford - Transport Economics and Sustainable Mobility"
 image: /images/JackCrawford_Headshot-2.jpeg
 author_profile: true
 redirect_from: 
@@ -10,6 +10,10 @@ redirect_from:
 permalink: /
 ---
 
-Jack Crawford is an Associate Economic Affairs Officer at the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP) and a PhD candidate in Economics at Kyoto University, Japan. His work focuses on sustainable transport and electric mobility. He has held project leadership roles with both ESCAP and the International Labour Organization, leading technical cooperation and capacity building projects involving governments, international organizations, industry, workers, and development partners. As a PMP® certified project manager, his work has included supporting the financing and implementation of pilot electric bus fleets in Lao PDR, the Philippines, Sri Lanka, and Tajikistan. Jack is the author of several United Nations publications, including a flagship report on the electrification of public transport and policy briefs on financing electric mobility. Jack is from the United Kingdom.
+Welcome to my personal website, which brings together a collection of publications, policy reports, conference presentations, and other materials from my professional and academic work. This website serves as a personal repository of my work for academic and professional reference.
 
-私は、アジア太平洋地域における気候資金および電動モビリティの社会経済的側面を専門としています。京都大学での経済学博士研究は、国際労働機関および国連アジア太平洋経済社会委員会においてプロジェクトリードを務めるなど、地域の交通分野における取り組みを推進してきた実務経験に基づいています。PMP®資格を有するプロジェクトマネージャーとして、ラオス人民民主共和国、フィリピン、スリランカ、タジキスタンにおける電動バスのパイロット導入に向けた資金調達を含む、能力強化および技術協力プロジェクトを主導してきました。また、公共交通の電動化に関する旗艦報告書から、電動モビリティの資金調達に関する政策提言まで、複数の国連刊行物を執筆しています。京都大学では、経済学およびアジアの持続可能な開発に関する修士号を取得し、修士論文では電気自動車への社会技術的転換を研究しました。
+I am currently an Associate Economic Affairs Officer at the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), working on sustainable transport policy and development. My research interests include transport economics, electric mobility, climate finance, and the socioeconomic implications of the transition towards more sustainable transport systems.
+
+My professional experience spans ESCAP and the International Labour Organization (ILO), where I have contributed to policy research, technical cooperation, and capacity building initiatives across Asia and the Pacific. I also hold a master's degree in economics from Kyoto University, Japan, where my research examined the sociotechnical transition to electric vehicles.
+
+本ウェブサイトでは、これまでの実務および学術研究を通じて携わってきた刊行物、政策報告書、国際会議での発表資料などを紹介しています。現在、国連アジア太平洋経済社会委員会（ESCAP）に勤務し、持続可能な交通政策および開発に関する業務に従事しています。主な研究関心は、交通経済学、電動モビリティ、気候資金、持続可能な交通システムへの移行に伴う社会経済的影響です。これまで、ESCAPおよび国際労働機関（ILO）において、アジア太平洋地域の政策研究、技術協力、人材育成に携わってきました。また、京都大学で経済学の修士号を取得し、電気自動車への社会技術的転換について研究しました。本ウェブサイトは、学術的および実務的な参考資料として、これまでの研究や活動の成果を個人的にまとめたものです。
