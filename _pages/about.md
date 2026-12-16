@@ -10,9 +10,9 @@ redirect_from:
 permalink: /
 ---
 
-Welcome to my personal website, which brings together a collection of publications, policy reports, conference presentations, and other materials from my professional and academic work. This website serves as a personal repository of my work for academic and professional reference.
+Welcome to my personal website, which brings together a collection of publications, conference presentations, and other materials from my professional and academic work. This website serves as a personal repository of my work for academic and professional reference only.
 
-I am currently an Associate Economic Affairs Officer at the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), working on sustainable transport policy and development. My research interests include transport economics, electric mobility, climate finance, and the socioeconomic implications of the transition towards more sustainable transport systems.
+I am currently an Associate Economic Affairs Officer at the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), working on sustainable transport policy. My research interests include transport economics, electric mobility, climate finance, and the socioeconomic implications of the transition towards more sustainable transport systems.
 
 My professional experience spans ESCAP and the International Labour Organization (ILO), where I have contributed to policy research, technical cooperation, and capacity building initiatives across Asia and the Pacific. I also hold a master's degree in economics from Kyoto University, Japan, where my research examined the sociotechnical transition to electric vehicles.
 
