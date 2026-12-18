@@ -66,7 +66,7 @@ author_profile: true
 <tbody>
 <tr>
 <td width="5%">[1]</td>
-<td width="85%"><strong>United Nations ESCAP</strong> (2026).<br><em>Moving People and Goods into the New Year.</em></td>
+<td width="85%"><strong>United Nations ESCAP</strong>.<br><em>Moving People and Goods into the New Year.</em></td>
 <td width="10%"><a href="https://www.unescap.org/blog/moving-people-and-goods-new-year" target="_blank"><strong>Available here</strong></a></td>
 </tr>
 <tr>
