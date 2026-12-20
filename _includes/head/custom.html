@@ -31,7 +31,15 @@
 <!-- end custom head snippets -->
 
 {% if page.url == "/" %}
-<script type="application/ld+json">{{ site.data.portfolio_profile | jsonify }}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://jackcrawford.net/#profile",
+  "url": "https://jackcrawford.net/",
+  "mainEntity": {{ site.data.portfolio_profile | jsonify }}
+}
+</script>
 {% endif %}
 {% if page.url == "/research/" or page.url == "/talks/" %}
 <link rel="stylesheet" href="{{ '/assets/css/portfolio-lists.css' | relative_url }}">
