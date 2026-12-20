@@ -3,7 +3,7 @@
 {% for entry in include.entries %}
 <tr>
 <td width="5%">[{{ forloop.index }}]</td>
-<td width="85%">{{ entry.citation_html }}</td>
+<td width="85%">{{ entry.citation_html }}{% if entry.detail_url %}<br><a href="{{ entry.detail_url | relative_url }}" aria-label="Publication details: {{ entry.title | escape }}">Publication details</a>{% endif %}</td>
 <td width="10%">{% if entry.url %}{% assign action = entry.link_label | default: include.link_label | default: "View source" %}<a href="{{ entry.url | escape }}" target="_blank" rel="noopener" aria-label="{{ action | escape }}: {{ entry.citation_html | strip_html | strip_newlines | strip | escape }}"><strong>{{ action | escape }}</strong></a>{% endif %}</td>
 </tr>
 {% endfor %}

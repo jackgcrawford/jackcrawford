@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign work = site.data.research_entries.publications | where: "detail_url", page.url | first %}
+<div id="main" role="main">
+  {% include sidebar.html %}
+  <article class="page">
+    <div class="page__inner-wrap">
+      <header>
+        <p><a href="{{ '/research/' | relative_url }}">← All research</a></p>
+        <h1 class="page__title">{{ page.title | escape }}</h1>
+        <p>{{ page.publication_kind | escape }}</p>
+      </header>
+      <section class="page__content">
+        <p>{{ page.description | escape }}</p>
+        {% if work %}
+          <h2>Citation</h2>
+          <p>{{ work.citation_html }}</p>
+          <p><a href="{{ work.url | escape }}">{{ work.link_label | default: "Visit the publisher" | escape }}</a>{% if page.alternate_source %}
+          · <a href="{{ page.alternate_source | escape }}">{{ page.alternate_source_label | escape }}</a>{% endif %}</p>
+        {% endif %}
+        {% if page.image %}
+          <figure>
+            <img src="{{ page.image | relative_url }}" alt="Cover of {{ page.title | escape }}" loading="lazy" style="max-width: 19rem; width: 100%; height: auto;">
+          </figure>
+        {% endif %}
+        <p><a href="{{ '/' | relative_url }}">About Jack Crawford</a></p>
+        {{ content }}
+      </section>
+    </div>
+  </article>
+</div>

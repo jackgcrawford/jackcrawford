@@ -1,15 +1,14 @@
 ---
-title: "Policy Brief on the Three Pillars of Liveable Cities in Asia and the Pacific: Exploring the Nexus of Health, Road Safety, and Urban Mobility"
+layout: publication-profile
 collection: publications
-category: report
 permalink: /publication/2024-12-09-monograph
-date: 2024-12-09
-venue: 'United Nations Economic and Social Commission for Asia and Pacific'
-paperurl: 'https://www.unescap.org/kp/2024/three-pillars-liveable-cities-asia-and-pacific#'
+title: "Three Pillars of Liveable Cities in Asia and the Pacific: Exploring the Nexus of Health, Road Safety, and Urban Mobility"
+page_title: "Three Pillars of Liveable Cities in Asia and the Pacific: Exploring the Nexus of Health, Road Safety, and Urban Mobility | Jack Crawford"
+description: "This brief looks at urban mobility, road safety and public health as connected policy questions. It discusses how safer streets, public transport and active travel can help cities address road injury, pollution and unequal access together."
+publication_kind: "Policy brief · 2024"
+publication_profile: true
+author_profile: true
+image: /images/3pillars.png
+alternate_source: https://repository.unescap.org/items/22a4fe18-6bf9-471a-a728-8158d90ad9f9
+alternate_source_label: "View the ESCAP repository record"
 ---
-<a href="https://www.unescap.org/kp/2024/three-pillars-liveable-cities-asia-and-pacific#" target="_blank">
-  <img src="/images/3pillars.png">
-</a>
-
-
-The policy brief Three Pillars of Livable Cities in the Asia-Pacific explores the critical nexus of health, road safety, and urban mobility, emphasizing the need for sustainable transport measures to address challenges such as pollution, road traffic injuries, and social inequities exacerbated by rapid urbanization. It highlights the shift from traditional transport planning to integrated approaches that promote active transport modes, public transit, and inclusive urban mobility solutions. Leveraging frameworks like Avoid-Shift-Improve and ESCAP's Sustainable Urban Transport Index (SUTI), the brief outlines a collaborative, phased approach to sustainable urban mobility planning. By embedding people-centered policies and fostering political commitment, it underscores the transformative potential of sustainable transport to improve public health, reduce carbon emissions, and enhance equity and resilience in Asia-Pacific cities.

@@ -15,4 +15,11 @@ permalink: /sitemap.xml
       {% endif %}
     {% endif %}
   {% endfor %}
+  {% assign publication_paths = site.data.research_entries.publications | map: "detail_url" | compact | uniq %}
+  {% for path in publication_paths %}
+    {% assign publication_page = site.publications | where: "url", path | first %}
+    {% if publication_page and publication_page.publication_profile %}
+  <url><loc>{{ path | absolute_url | xml_escape }}</loc></url>
+    {% endif %}
+  {% endfor %}
 </urlset>
