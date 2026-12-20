@@ -26,7 +26,7 @@ or changes to GitHub publishing settings are required.
 ## Talks, About and Contact
 
 - For a talk: use the same preview command with
-  --section professional-talks (or --section academic-talks), --title, and
+  --section professional-talks (or --section academic-talks or --section media), --title, and
   --publisher for the organizer. A link is optional. The talk tables number
   both sections independently.
 - About is intentionally edited directly in _pages/about.md. Review both

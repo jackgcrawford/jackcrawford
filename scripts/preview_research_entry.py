@@ -12,7 +12,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH_DATA = ROOT / "_data" / "research_entries.json"
 TALK_DATA = ROOT / "_data" / "talk_entries.json"
-TALK_SECTIONS = {"professional-talks", "academic-talks"}
+TALK_SECTIONS = {"professional-talks", "academic-talks", "media"}
 ESCAP_HOSTS = {"www.unescap.org", "unescap.org"}
 TRACKING = {"gclid", "fbclid"}
 CAP = 512 * 1024
@@ -86,7 +86,7 @@ def escap_title(url):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("url", nargs="?", help="Official source URL (optional for talks)")
-    parser.add_argument("--section", choices=["publications", "opinion", "professional-talks", "academic-talks"])
+    parser.add_argument("--section", choices=["publications", "opinion", "professional-talks", "academic-talks", "media"])
     parser.add_argument("--title", help="Exact publication title (overrides ESCAP metadata)")
     parser.add_argument("--publisher", help="Publisher, journal, or talk organizer")
     parser.add_argument("--authors", default="", help="Author list, as it should appear")

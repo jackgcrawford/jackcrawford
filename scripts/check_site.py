@@ -45,7 +45,7 @@ def main():
               f'Unexpected route for {page}: wanted {route}.')
         check(bits[2].strip(), f'Empty page: {page}.')
     verify_entries('_data/research_entries.json', {'publications','opinion'}, True)
-    verify_entries('_data/talk_entries.json', {'professional_talks','academic_talks'}, False)
+    verify_entries('_data/talk_entries.json', {'professional_talks','academic_talks','media'}, False)
     address = json.loads(read('_data/site_contact.json')).get('public_email','')
     check(re.fullmatch(r'[\w.+-]+ \[at\] [\w.-]+\.[a-zA-Z]{2,}', address),
           'Contact address should use the public [at] format.')

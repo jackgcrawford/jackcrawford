@@ -23,10 +23,8 @@ author_profile: true
 
 <hr>
 
-<h3>Publications</h3>
-{% include research-table.html entries=site.data.research_entries.publications link_label="Available here" %}
+<h2>Publications</h2>
+{% include research-table.html entries=site.data.research_entries.publications link_label="View publication" %}
 
-<div style="margin-top: 1.5rem;"></div>
-
-<h3>Opinion Pieces</h3>
-{% include research-table.html entries=site.data.research_entries.opinion link_label="Available here" %}
+<h2>Opinion Pieces</h2>
+{% include research-table.html entries=site.data.research_entries.opinion link_label="View publication" %}

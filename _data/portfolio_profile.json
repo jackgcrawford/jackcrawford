@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://jackcrawford.net/#person",
+  "name": "Jack Crawford",
+  "alternateName": [
+    "Jack Gregory Crawford",
+    "Jack G. Crawford"
+  ],
+  "url": "https://jackcrawford.net/",
+  "image": "https://jackcrawford.net/images/JackCrawford_Headshot-2.jpeg",
+  "jobTitle": "Associate Economic Affairs Officer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "United Nations Economic and Social Commission for Asia and the Pacific",
+    "url": "https://www.unescap.org/"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Kyoto University",
+      "url": "https://www.kyoto-u.ac.jp/en"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Nottingham",
+      "url": "https://www.nottingham.ac.uk/"
+    }
+  ],
+  "description": "Transport economics, sustainable mobility, electric mobility and climate finance in Asia and the Pacific.",
+  "knowsAbout": [
+    "Transport economics",
+    "Sustainable mobility",
+    "Electric mobility",
+    "Climate finance"
+  ],
+  "sameAs": [
+    "https://orcid.org/0009-0004-5611-9024",
+    "https://www.linkedin.com/in/jackcraw/",
+    "https://scholar.google.com/citations?user=Uz3AxGsAAAAJ&hl=en",
+    "https://www.researchgate.net/profile/Jack-Crawford-10",
+    "https://researchmap.jp/jackcrawford"
+  ]
+}
