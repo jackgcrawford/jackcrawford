@@ -1,0 +1,18 @@
+---
+layout: none
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {% assign links = site.data.navigation.main | map: "url" | uniq %}
+  {% for path in links %}
+    {% assign first_character = path | slice: 0, 1 %}
+    {% assign first_two = path | slice: 0, 2 %}
+    {% if first_character == "/" and first_two != "//" %}
+      {% assign actual_page = site.pages | where: "url", path | first %}
+      {% if actual_page and actual_page.sitemap != false %}
+  <url><loc>{{ path | absolute_url | xml_escape }}</loc></url>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+</urlset>
