@@ -26,5 +26,8 @@ author_profile: true
 <h2>Publications</h2>
 {% include research-table.html entries=site.data.research_entries.publications link_label="View publication" %}
 
+<h2 id="selected-contributions">Selected Contributions</h2>
+{% include research-table.html entries=site.data.research_entries.selected_contributions link_label="View report" %}
+
 <h2>Opinion Pieces</h2>
 {% include research-table.html entries=site.data.research_entries.opinion link_label="View publication" %}

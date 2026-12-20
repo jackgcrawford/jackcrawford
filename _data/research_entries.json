@@ -69,5 +69,17 @@
       "url": "https://www.unescap.org/blog/accelerating-transition-towards-electrification-public-transport-asia-and-pacific",
       "link_label": "Read the article"
     }
+  ],
+  "selected_contributions": [
+    {
+      "citation_html": "<strong>Impact Analysis Report on Electric Mobility in Bangkok: A Just Transition for the Urban Workforce</strong>. International Labour Organization, in collaboration with ESCAP, 2026.<br>\n<em>Acknowledged ESCAP contributor</em>: supported the report’s structure, reviewed the methodology and helped coordinate data collection.",
+      "url": "https://www.ilo.org/publications/impact-analysis-report-electric-mobility-bangkok-just-transition-urban",
+      "link_label": "ILO publication page"
+    },
+    {
+      "citation_html": "<strong>Bangkok’s Transition to Electric Mobility: A Just Transition for the Urban Workforce</strong>. Policy brief. ILO and ESCAP, 2026.<br>\n<em>Acknowledged ESCAP contributor</em>: reviewed and provided input on the brief.",
+      "url": "https://www.ilo.org/publications/bangkok%E2%80%99s-transition-electric-mobility-just-transition-urban-workforce",
+      "link_label": "ILO publication page"
+    }
   ]
 }
