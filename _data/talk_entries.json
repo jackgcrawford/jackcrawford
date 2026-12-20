@@ -62,5 +62,25 @@
       "url": "https://www.nottingham.ac.uk/careers/students/career-insights/from-nottingham-to-the-un-in-thailand-and-a-phd-in-japan.aspx",
       "link_label": "University profile"
     }
+  ],
+  "coordinated_events": [
+    {
+      "citation_html": "<strong>Plugged In, Not Left Out: Building a Just E-Mobility Future for Bangkok</strong>. 9 December 2026, online.<br>\nESCAP focal point. Closing webinar for the Bangkok just transition project and launch of the city’s EV Maintenance Technician Course.",
+      "url": "https://www.unescap.org/events/2026/plugged-not-left-out-building-just-e-mobility-future-bangkok#overview"
+    },
+    {
+      "citation_html": "<strong>Driving Gender-Inclusive E-Mobility: South-East Asia Regional Forum</strong>. 24 November 2026, Bangkok, Thailand.<br>\nESCAP focal point. Regional forum on training and career pathways for women in electric mobility.",
+      "url": "https://www.unescap.org/events/2026/driving-gender-inclusive-e-mobility-south-east-asia-regional-forum#overview"
+    },
+    {
+      "citation_html": "<strong>Empower E-Mobility Challenge</strong>. Awards ceremony: 27 February 2026, Bangkok, Thailand.<br>\nStudent design competition on inclusive electric transport. ESCAP focal point for the <a href=\"https://www.unescap.org/events/2026/cities-motion-how-youth-innovation-and-data-empowers-sustainable-transport\" target=\"_blank\" rel=\"noopener\">APFSD side event hosting the awards ceremony</a>.",
+      "url": "https://www.unescap.org/events/2026/empower-e-mobility-challenge#overview"
+    }
+  ],
+  "project_leadership": [
+    {
+      "citation_html": "<strong>Strengthening Transport Policies and Workforce Development for a Just Transition to Electric Mobility in Bangkok</strong>.<br>\n<strong>Role:</strong> Project Lead, UN ESCAP. The UK PACT-supported project brought together ESCAP, the International Labour Organization and the Bangkok Metropolitan Administration to develop inclusive transport policy and train workers for electric mobility.",
+      "url": "https://www.unescap.org/projects/strengthening-transport-policy"
+    }
   ]
 }
