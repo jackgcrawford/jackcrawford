@@ -1,0 +1,11 @@
+<table class="tg">
+<tbody>
+{% for entry in include.entries %}
+<tr>
+<td width="5%">[{{ forloop.index }}]</td>
+<td width="85%">{{ entry.citation_html }}</td>
+<td width="10%">{% if entry.url %}<a href="{{ entry.url | escape }}" target="_blank" rel="noopener"><strong>{{ include.link_label | default: "Available here" | escape }}</strong></a>{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
